@@ -1,0 +1,25 @@
+{
+  "name": "publisher",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "retained:set": "node retained_set.js",
+    "retained:clear": "node retained_clear.js",
+    "burst": "node burst.js",
+    "burst:multi": "node burst.js --topics demo/burst/a,demo/burst/b,demo/burst/c --count 60 --interval 20 --qos 0",
+    "burst:queue": "node burst.js --topic demo/queue --count 10 --interval 100 --qos 1",
+    "qos": "node qos.js",
+    "qos:0": "node qos.js --qos 0",
+    "qos:1": "node qos.js --qos 1",
+    "qos:2": "node qos.js --qos 2",
+    "lwt:clean": "node lwt_clean.js",
+    "lwt:crash": "node lwt_crash.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "mqtt": "^5.14.1"
+  }
+}
